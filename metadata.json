@@ -1,0 +1,6 @@
+{
+  "name": "Agent Workflow",
+  "description": "An interactive AI agent workflow simulator demonstrating intent classification, tool invocation, chain-of-thought reasoning, human-in-the-loop approval, and execution history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
